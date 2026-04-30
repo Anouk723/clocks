@@ -31,7 +31,7 @@
     background: black;
     top: 50%;
     transform-origin: 100%;
-    transform: rotate(90deg);
+    transform: rotate(0deg);
   }
 
   .hour {
@@ -66,6 +66,15 @@
     <div class="hand hour" id="hour-tokyo"></div>
     <div class="hand minute" id="minute-tokyo"></div>
     <div class="hand second" id="second-tokyo"></div>
+  </div>
+</div>
+
+<div class="clock-container">
+  <h2>Istanbul</h2>
+  <div class="clock" id="clock-istanbul">
+    <div class="hand hour" id="hour-istanbul"></div>
+    <div class="hand minute" id="minute-istanbul"></div>
+    <div class="hand second" id="second-istanbul"></div>
   </div>
 </div>
 
@@ -104,6 +113,7 @@ function updateClock(timeZone, prefix) {
 function runClocks() {
   updateClock('America/Los_Angeles', 'la');
   updateClock('Asia/Tokyo', 'tokyo');
+  updateClock('Europe/Istanbul', 'istanbul');
 }
 
 setInterval(runClocks, 1000);
